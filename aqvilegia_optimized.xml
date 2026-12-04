@@ -11,6 +11,55 @@
 <category id="1">Букеты</category>
 </categories>
 <offers>
+<offer id="11br" available="true">
+<name>Букет из 11 белых роз</name>
+<url>https://aqvilegia.ru/11br</url>
+<price>2490</price>
+<oldprice>2790</oldprice>
+<categoryId>1</categoryId>
+<currencyId>RUB</currencyId>
+<picture>https://m-files.cdn1.cc/lpfile/f/7/1/f712d72da556edb27d7259c636a44d4b.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/b/7/d/b7dd1488390d542f74265364743322c8.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/0/7/c/07c3e4d5adb9ce845f4000d374c3395b.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/2/c/3/2c3cf82b4550439c59bce85fab89cf61.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/3/4/b/34bd2978f84a93b77274ce9bf014f501.jpeg</picture>
+<param name="Цвет">Белый</param>
+<description><![CDATA[Доставка свежих букетов роз в Москве]]></description>
+<sales_notes>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</sales_notes>
+<collectionId>col_11rose</collectionId>
+</offer>
+<offer id="49mrp" available="true">
+<name>Букет из 49 роз пинк флойд премиум 80 см</name>
+<url>https://aqvilegia.ru/49mrp</url>
+<price>13990</price>
+<oldprice>14290</oldprice>
+<categoryId>1</categoryId>
+<currencyId>RUB</currencyId>
+<picture>https://m-files.cdn1.cc/lpfile/8/e/f/8ef5ffc48f365ce1c19ffc1db3b8c572.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/6/9/e/69e80636ad0e78bf791c9c43b9d369ca.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/8/6/7/8679ba3fb77064da67bff9c8c253248c.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/0/4/f/04f15cadfaee355c6745732e1ad81766.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/8/e/0/8e06e5b60c7c56b48c9d7a47e06d44ec.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/3/f/8/3f8db3db63a34b0c421a0b791c6138e0.jpeg</picture>
+<description><![CDATA[Доставка свежих букетов роз в Москве]]></description>
+<sales_notes>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</sales_notes>
+</offer>
+<offer id="25mrp" available="true">
+<name>Букет из 25 роз пинк флойд премиум 80 см</name>
+<url>https://aqvilegia.ru/25mrp</url>
+<price>7490</price>
+<oldprice>7790</oldprice>
+<categoryId>1</categoryId>
+<currencyId>RUB</currencyId>
+<picture>https://m-files.cdn1.cc/lpfile/5/3/e/53e52b1d98e53de5b91163da94da9778.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/e/7/0/e70fd1d9d016966b2ec7d7a5d44025d8.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/9/1/8/918472232c0db287f75ea17fad4a2ae0.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/9/7/f/97fb1ae9933b4dfcfbec2e5c79605915.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/8/0/f/80f29dc427834508c678c0900b1cba06.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/a/7/0/a70ed3da7fcef009d0d7d7cae3bb4294.jpeg</picture>
+<description><![CDATA[Доставка свежих букетов роз в Москве]]></description>
+<sales_notes>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</sales_notes>
+</offer>
 <offer id="49brp" available="true">
 <name>Букет из 49 белых роз премиум 80 см</name>
 <url>https://aqvilegia.ru/49brp</url>
@@ -681,6 +730,38 @@
 <sales_notes>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</sales_notes>
 <collectionId>col_21rose</collectionId>
 </offer>
+<offer id="11nrr" available="true">
+<name>Букет из 11 нежно-розовых роз</name>
+<url>https://aqvilegia.ru/11nrr</url>
+<price>2490</price>
+<oldprice>2790</oldprice>
+<categoryId>1</categoryId>
+<currencyId>RUB</currencyId>
+<picture>https://m-files.cdn1.cc/lpfile/5/8/8/5884e3bf9b7b0c54ad5b3016724d4ace.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/f/0/9/f09a0958b55652360a4dd343efef2ffe.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/7/a/f/7afa73e05e48acff1729c2d5707d8864.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/4/6/a/46a4a00978d5885b99fd10d8d907a15a.jpeg</picture>
+<param name="Цвет">Розовый</param>
+<description><![CDATA[Доставка свежих букетов роз в Москве]]></description>
+<sales_notes>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</sales_notes>
+<collectionId>col_11rose</collectionId>
+</offer>
+<offer id="11ri" available="true">
+<name>Букет из 11 роз Испания</name>
+<url>https://aqvilegia.ru/11ri</url>
+<price>2490</price>
+<oldprice>2790</oldprice>
+<categoryId>1</categoryId>
+<currencyId>RUB</currencyId>
+<picture>https://m-files.cdn1.cc/lpfile/c/0/e/c0e6fc6764bb22b87b363fb0768686b8.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/a/4/e/a4e753143497e671b8d0fc4126dea9ce.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/0/4/a/04a1f2d50b49157b4477f1330e36de1f.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/3/0/5/3053752e28d3273472f29632eacea00e.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/1/a/e/1ae9cfde060e199edd9992d7324b3227.jpeg</picture>
+<description><![CDATA[Доставка свежих букетов роз в Москве]]></description>
+<sales_notes>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</sales_notes>
+<collectionId>col_11rose</collectionId>
+</offer>
 <offer id="11kr" available="true">
 <name>Букет из 11 красных роз</name>
 <url>https://aqvilegia.ru/11kr</url>
@@ -705,7 +786,7 @@
 <url>https://aqvilegia.ru/11rose</url>
 <name>Букеты из 11 роз</name>
 <description>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</description>
-<picture>https://m-files.cdn1.cc/lpfile/3/b/6/3b6a0fd3046318ec9818b496a1543536.jpeg</picture>
+<picture>https://m-files.cdn1.cc/lpfile/f/7/1/f712d72da556edb27d7259c636a44d4b.jpeg</picture>
 </collection>
 <collection id="col_21rose">
 <url>https://aqvilegia.ru/21rose</url>
@@ -730,6 +811,24 @@
 <name>Букеты из 101 розы</name>
 <description>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</description>
 <picture>https://m-files.cdn1.cc/lpfile/f/f/6/ff6ff846092d00988ea11f02f71afa69.jpeg</picture>
+</collection>
+<collection id="11br">
+<url>https://aqvilegia.ru/11br</url>
+<name>Букет из 11 белых роз</name>
+<description>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</description>
+<picture>https://m-files.cdn1.cc/lpfile/f/7/1/f712d72da556edb27d7259c636a44d4b.jpeg</picture>
+</collection>
+<collection id="49mrp">
+<url>https://aqvilegia.ru/49mrp</url>
+<name>Букет из 49 роз пинк флойд премиум 80 см</name>
+<description>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</description>
+<picture>https://m-files.cdn1.cc/lpfile/8/e/f/8ef5ffc48f365ce1c19ffc1db3b8c572.jpeg</picture>
+</collection>
+<collection id="25mrp">
+<url>https://aqvilegia.ru/25mrp</url>
+<name>Букет из 25 роз пинк флойд премиум 80 см</name>
+<description>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</description>
+<picture>https://m-files.cdn1.cc/lpfile/5/3/e/53e52b1d98e53de5b91163da94da9778.jpeg</picture>
 </collection>
 <collection id="49brp">
 <url>https://aqvilegia.ru/49brp</url>
@@ -947,6 +1046,18 @@
 <name>Букет из 21 красной розы</name>
 <description>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</description>
 <picture>https://m-files.cdn1.cc/lpfile/a/e/f/aefbe013f5f8f0731b74f531508a5d31.jpeg</picture>
+</collection>
+<collection id="11nrr">
+<url>https://aqvilegia.ru/11nrr</url>
+<name>Букет из 11 нежно-розовых роз</name>
+<description>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</description>
+<picture>https://m-files.cdn1.cc/lpfile/5/8/8/5884e3bf9b7b0c54ad5b3016724d4ace.jpeg</picture>
+</collection>
+<collection id="11ri">
+<url>https://aqvilegia.ru/11ri</url>
+<name>Букет из 11 роз Испания</name>
+<description>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</description>
+<picture>https://m-files.cdn1.cc/lpfile/c/0/e/c0e6fc6764bb22b87b363fb0768686b8.jpeg</picture>
 </collection>
 <collection id="11kr">
 <url>https://aqvilegia.ru/11kr</url>
