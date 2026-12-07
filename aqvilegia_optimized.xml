@@ -265,19 +265,10 @@
 <offer id="101kr" available="true">
 <name>Букет из 101 красной розы</name>
 <url>https://aqvilegia.ru/101kr</url>
-<price>9990</price>
-<oldprice>10290</oldprice>
+<price>0</price>
 <categoryId>1</categoryId>
 <currencyId>RUB</currencyId>
-<picture>https://m-files.cdn1.cc/lpfile/7/1/7/7173ce4778ea41fe132c5703e30168f5.png</picture>
-<picture>https://m-files.cdn1.cc/lpfile/f/d/f/fdf3163c722f69c6ad7a682b127ee828.png</picture>
-<picture>https://m-files.cdn1.cc/lpfile/9/a/4/9a4478379c31e50b7b52110b2fb8bba7.png</picture>
-<picture>https://m-files.cdn1.cc/lpfile/c/d/e/cdea27696f879de73ebb9414c93c06c9.png</picture>
 <param name="Цвет">Красный</param>
-<param name="Высота букета">50 см</param>
-<param name="Высота букета">60 см</param>
-<param name="Высота букета">70 см</param>
-<param name="Высота букета">80 см</param>
 <description><![CDATA[Доставка свежих букетов роз в Москве]]></description>
 <sales_notes>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</sales_notes>
 <collectionId>col_101rose</collectionId>
@@ -904,7 +895,6 @@
 <url>https://aqvilegia.ru/101kr</url>
 <name>Букет из 101 красной розы</name>
 <description>Доставка 24/7. Фото перед отправкой. Бесплатные консультации флористов</description>
-<picture>https://m-files.cdn1.cc/lpfile/7/1/7/7173ce4778ea41fe132c5703e30168f5.png</picture>
 </collection>
 <collection id="51br">
 <url>https://aqvilegia.ru/51br</url>
